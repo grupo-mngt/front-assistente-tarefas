@@ -1,5 +1,32 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Assistente de Tarefas
+
+Esta aplicação exibe projetos e tarefas de um banco Supabase. Atualmente, usa dados mocados para desenvolvimento.
+
+### Funcionalidades
+
+- Header com o nome da aplicação
+- Filtros por status de projeto e tarefa
+- Projetos exibidos como accordions expansíveis
+- Tarefas listadas dentro de cada projeto
+- Cores indicativas de status (bolinhas coloridas)
+
+### Status e Cores
+
+- **Projetos**: active (verde), paused (amarelo), done (cinza)
+- **Tarefas**: pending (azul), doing (laranja), done (verde)
+
+### Como usar dados reais do Supabase
+
+1. Preencha as variáveis no `.env`:
+   ```
+   SUPABASE_URL=your_supabase_url
+   SUPABASE_API_KEY=your_supabase_api_key
+   ```
+2. No arquivo `app/page.tsx`, descomente as linhas relacionadas ao Supabase e comente as de mockData.
+3. Certifique-se de que as tabelas `projects` e `tasks` existem no Supabase com as colunas descritas.
+
 ## Getting Started
 
 First, run the development server:
